@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mobile Analyzer</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .lang-switcher {
+            text-align: right;
+            margin-bottom: 24px;
+        }
+        .lang-switcher button {
+            background: none;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 6px 14px;
+            font-size: 13px;
+            cursor: pointer;
+            margin-left: 6px;
+            color: #555;
+        }
+        .lang-switcher button.active {
+            background: #333;
+            color: #fff;
+            border-color: #333;
+        }
+        h1 {
+            font-size: 24px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 { font-size: 18px; margin-top: 30px; color: #000; }
+        p, li { font-size: 15px; color: #555; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        a { color: #333; }
+        .footer {
+            margin-top: 50px;
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+        .contact-box {
+            background-color: #fafafa;
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid #eee;
+            margin-top: 20px;
+            font-size: 15px;
+            color: #555;
+            line-height: 1.8;
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switcher">
+        <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- 日本語 -->
+    <div id="content-ja">
+        <h1>スマホ分析（Mobile Analyzer） プライバシーポリシー</h1>
+        <p>個人開発者BunDev（以下「当方」）は、本アプリケーション「スマホ分析（Mobile Analyzer）」（以下「本アプリ」）におけるユーザーの情報の取り扱いについて、以下の通りプライバシーポリシーを定めます。</p>
+
+        <h2>1. 基本方針</h2>
+        <p>本アプリは、スマートフォンの状態と使い方をユーザー自身が知るためのアプリです。本アプリが読み取り、記録した情報は<strong>ユーザーの端末内にのみ保存され、当方を含む第三者に送信されることはありません</strong>。本アプリはインターネットを使う権限（INTERNET）を持たず、当方は本アプリの情報を受け取るサーバーを持ちません。アカウントの登録も不要です。広告SDK・分析SDK・クラッシュレポートサービスは一切使用していません。</p>
+
+        <h2>2. 端末内に記録する情報</h2>
+        <p>記録は初期状態でオンです。初めて起動したときに記録する内容を表示し、設定画面からいつでも止めることができます。</p>
+        <ul>
+            <li><strong>スマートフォンの状態</strong>（約30分ごと、本アプリを開いたとき、充電器につないだとき）：電池の残量・充電の状態とつなぎ方・温度・電圧・電流・充電サイクル数、端末の熱の段階、空き容量、空きメモリ、通信量、接続の種類、電波の強さ、画面の明るさ、音量、音の出力先、省電力の状態、起動回数と起動からの時間、記録した日時。</li>
+            <li><strong>歩数</strong>（「身体活動」を許可した場合のみ。本アプリを開いたとき）：端末が数えた、起動してからの歩数。</li>
+            <li><strong>設定とアプリの変化</strong>：画面・文字の大きさ・言語・タイムゾーン・省電力・機内モード・VPN・Bluetooth・NFC・位置情報サービスのオンとオフ・おやすみモード・標準で使うアプリ・Androidのバージョンなどの設定の値、およびアプリ一覧に表示されるアプリの名前・バージョン・追加日または更新日と、それらが変わった日時。VPNや位置情報については、オンかオフかのみを記録し、接続先や現在地は記録しません。「記録の引っ越し」をした場合は、前のスマートフォンの機種名も残ります。</li>
+            <li><strong>使い方の情報</strong>（「使用状況へのアクセス」を許可した場合のみ。1日1回）：画面がついていた時間、画面をつけた回数、ロックを解除した回数、その日に最初と最後に使った時刻、アプリごとの使用時間・開いた回数・通知の数・通信量・容量、写真・動画・音楽の合計の容量。許可したときに、Androidが端末内に残している過去の使用時間の合計も写します。この中には、本アプリをインストールする前の期間の分が含まれます。</li>
+            <li><strong>ユーザーが入力・操作した内容</strong>：充電器に付けた名前、「試してみる」で選んだアプリと目標、故障チェックの結果、「予測」の実験の結果、表示の設定、Proプランの購入の有無。</li>
+        </ul>
+        <p>通知・メッセージ・写真・ファイルの中身、入力した文字、閲覧したウェブページ、現在地、連絡先、電話番号、通話履歴は、読み取ることも記録することもありません。</p>
+
+        <h2>3. 画面に表示するためだけに読み取る情報</h2>
+        <p>機種名、Androidの情報、端末の識別子（Android ID）、IPアドレス、センサーの値、アプリに許可されている権限などは、画面に表示し、その場で分析するために読み取ります。これらを一覧として記録することはありません。Android IDは、第6条の記録のファイルに、同じ端末かどうかを見分ける印を付けるためにも使用します。この印は元の識別子に戻せない形に変換した短い文字列で、Android IDそのものはファイルに入りません。</p>
+
+        <h2>4. 利用目的</h2>
+        <p>第2条および第3条の情報は、端末の状態と使い方の表示、分析、助言、予測、ウィジェットの表示、およびユーザーが選んだ場合の画像やファイルの作成にのみ使用します。広告、ユーザーの追跡、本人の特定には使用しません。</p>
+
+        <h2>5. 保存期間と削除</h2>
+        <ul>
+            <li>スマートフォンの状態の記録は最新の30,000件、設定とアプリの変化は最新の20,000件、アプリごとの容量は約3年分までを保存し、それを超えた古いものから自動的に削除します。1日ごとの使い方の情報は、ユーザーが削除するまで保存します。</li>
+            <li>設定画面または「分析」タブの「全部削除」により、第2条の記録のうち、スマートフォンの状態、歩数、設定とアプリの変化、使い方の情報、充電器の名前、「試してみる」の内容をすべて削除できます。故障チェックの結果は、故障チェックの画面で削除できます。「予測」の実験の結果と表示の設定は、アンインストールにより削除されます。</li>
+            <li>本アプリをアンインストールすると、端末内の本アプリの情報はすべて削除されます。ただし、ユーザーが自ら書き出し、保存、共有したファイルや画像は残ります。</li>
+            <li>Androidのクラウドバックアップおよび機種変更時の転送の対象から、本アプリの情報をすべて除外しています。</li>
+        </ul>
+
+        <h2>6. ユーザーが自ら外に出す場合</h2>
+        <p>次の機能は、<strong>ユーザーが自ら操作した場合にのみ</strong>動作します。渡した先での取り扱いは、ユーザーが選んだアプリやサービスの規約に従います。</p>
+        <ul>
+            <li><strong>記録の引っ越し</strong>：第2条の記録（歩数、アプリごとの使用時間、充電器の名前を含みます）と機種名、第3条の印を1つのファイルに書き出します。保存先はユーザーが選びます。<strong>このファイルは暗号化されていません。</strong>ファイルを開いた人は中身を読むことができますので、取り扱いにご注意ください。読み込みのときは、入れ替える前の記録の控えを、30日間は元に戻せるように端末内の本アプリ専用領域に保存します。控えは、期間を過ぎた後に「記録の引っ越し」の画面を開いたとき、元に戻したとき、または「全部削除」をしたときに削除されます。</li>
+            <li><strong>画像の共有と保存</strong>：月のまとめとスマホの健康診断書を画像にして、ユーザーが選んだアプリに渡す、または選んだ場所に保存します。月のまとめのアプリ名は、初期状態で隠れています。健康診断書には機種名が入ります。渡すために作った画像は端末内の本アプリ専用領域に一時的に残り、次に画像を作るときに1日以上前のものを削除します（「全部削除」でも削除されます）。</li>
+            <li><strong>値のコピー</strong>：詳細情報の値を、端末のクリップボードにコピーします。</li>
+        </ul>
+        <p>なお、ホーム画面に置いたウィジェットの内容は、端末の画面を見た人の目に触れます。アプリの名前は、ユーザーが設定でオンにした場合にのみ表示します。</p>
+
+        <h2>7. 権限の使用について</h2>
+        <ul>
+            <li><strong>使用状況へのアクセス (PACKAGE_USAGE_STATS)</strong>【任意】：第2条の使い方の情報、アプリごとの容量と通信量、最後に使った日を表示し、分析するため。</li>
+            <li><strong>身体活動 (ACTIVITY_RECOGNITION)</strong>【任意】：端末が数えた歩数を表示し、記録するため。健康状態の判定には使用しません。</li>
+            <li><strong>電話 (READ_PHONE_STATE / READ_BASIC_PHONE_STATE)</strong>【Android 12以前では任意】：4G・5Gなどの回線の種類を表示するため。電話番号、通話の状態や履歴は読み取りません。</li>
+            <li><strong>マイク (RECORD_AUDIO)</strong>【任意】：故障チェックで、ユーザーが操作したときに約3秒間だけ録音し、その場で再生するため。録音はファイルに保存せず、送信もしません。</li>
+            <li><strong>生体認証 (USE_BIOMETRIC)</strong>：故障チェックで、指紋センサーの反応を確かめるため。指紋の情報はAndroidが管理し、本アプリが受け取るのは認証の結果のみです。</li>
+            <li><strong>振動 (VIBRATE)</strong>：故障チェックで、振動を確かめるため。</li>
+            <li><strong>ネットワーク状態の確認 (ACCESS_NETWORK_STATE)</strong>：接続の種類や状態を表示し、記録するため。この権限で通信を行うことはありません。</li>
+            <li><strong>起動完了受信・スリープの防止 (RECEIVE_BOOT_COMPLETED / WAKE_LOCK)</strong>：端末の再起動後も、定期の記録を続けるため。</li>
+            <li><strong>アプリ内課金 (com.android.vending.BILLING)</strong>：Google Playを通じたProプランの購入と復元のため。</li>
+        </ul>
+        <p>【任意】の権限は、許可しなくても本アプリを利用できます。許可した後も、端末の設定からいつでも取り消せます。</p>
+
+        <h2>8. 外部への送信と第三者サービス</h2>
+        <p>本アプリから、当方または第三者へ、ユーザーに関する情報を送信することはありません。ユーザーの情報を第三者に提供、販売することもありません。</p>
+        <p><strong>Google Play（配信と決済）</strong><br>
+        Proプランの購入と復元は、端末のGoogle Playストアを通じて行われます。支払いの情報はGoogle社が管理し、当方がクレジットカード番号等を受け取ることはありません。当方は、注文番号、購入日時、商品、金額、国や地域など、Google社が開発者に提供する範囲の注文情報を、Google社の管理画面で確認できます。</p>
+        <p>また、ユーザーが端末の設定で使用状況や診断情報をGoogle社に送ることに同意している場合、本アプリの異常終了などに関する情報を、Google社が開発者向けの統計として当方に提供することがあります。これはAndroidとGoogle Playの機能によるもので、本アプリが送信するものではありません。Google社による取り扱いについては、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google社のプライバシーポリシー</a>をご覧ください。</p>
+
+        <h2>9. お子様の利用について</h2>
+        <p>本アプリは子ども向けに設計されたものではありません。年齢にかかわらず、当方が本アプリを通じて個人情報を収集することはありません。</p>
+
+        <h2>10. プライバシーポリシーの変更</h2>
+        <p>当方は、本ポリシーを変更することがあります。変更後の内容は、本ページに掲載します。取り扱う情報や目的が大きく変わる場合は、本アプリ内でもお知らせします。</p>
+
+        <h2>11. お問い合わせ窓口</h2>
+        <div class="contact-box">
+            <strong>BunDev</strong><br>
+            住所：〒105-0013 東京都港区浜松町２丁目２番１５号 浜松町ダイヤビル２Ｆ<br>
+            メール：support.bun.apps@gmail.com
+        </div>
+
+        <div class="footer">
+            制定日：2026年12月23日<br>
+            © 2026 BunDev
+        </div>
+    </div>
+
+    <!-- English -->
+    <div id="content-en" class="hidden">
+        <h1>Mobile Analyzer Privacy Policy</h1>
+        <p>BunDev ("we" or "us"), an independent developer, sets out below how the application "Mobile Analyzer" ("the App") handles user information.</p>
+
+        <h2>1. Basic Policy</h2>
+        <p>The App helps you understand the condition of your phone and how you use it. Everything the App reads and records is <strong>stored only on your device and is never sent to us or any third party</strong>. The App does not hold the permission to use the internet (INTERNET), and we operate no server that receives information from the App. No account is needed. We use no advertising SDK, analytics SDK or crash reporting service.</p>
+
+        <h2>2. Information Recorded on Your Device</h2>
+        <p>Recording is on by default. The App shows what it records when you first launch it, and you can stop recording at any time in the settings.</p>
+        <ul>
+            <li><strong>Phone condition</strong> (about every 30 minutes, when you open the App, and when you connect a charger): battery level, charging state and connection type, temperature, voltage, current and charge cycles; thermal status; free storage; free memory; data usage; connection type; signal strength; screen brightness; volume; sound output; battery saver status; boot count and time since boot; and the date and time of the record.</li>
+            <li><strong>Steps</strong> (only if you allow "Physical activity", when you open the App): the number of steps counted by the device since it was started.</li>
+            <li><strong>Changes to settings and apps</strong>: the values of settings such as display, text size, language, time zone, battery saver, airplane mode, VPN, Bluetooth, NFC, location services on or off, Do Not Disturb, default apps and Android version; the name, version and install or update date of the apps shown in your app list; and when any of these changed. For VPN and location, only whether they are on or off is recorded, never where you connect or where you are. If you move records from another phone, the model name of that phone is also kept.</li>
+            <li><strong>Usage information</strong> (only if you allow "Usage access", once a day): screen time, how many times the screen was turned on, number of unlocks, the first and last time of use each day; per-app usage time, number of opens, number of notifications, data usage and storage; and the total size of photos, videos and audio. When you allow access, the App also copies the past usage totals that Android keeps on the device. These include periods before you installed the App.</li>
+            <li><strong>What you enter or do</strong>: names you give to chargers, the app and goal you choose in "Try it", results of the hardware checks, results of the experiments in Forecast, display settings, and whether you have purchased the Pro Plan.</li>
+        </ul>
+        <p>The App never reads or records the contents of notifications, messages, photos or files, text you type, web pages you visit, your location, contacts, phone number or call history.</p>
+
+        <h2>3. Information Read Only to Show on Screen</h2>
+        <p>The App reads information such as the model name, Android details, the device identifier (Android ID), IP address, sensor values and the permissions granted to apps in order to show and analyze it on the spot. These are not kept as a record. The Android ID is also used to put a mark on the record file described in Section 6, so that the App can tell whether a file came from the same device. The mark is a short string converted so that it cannot be turned back into the original identifier, and the Android ID itself is not included in the file.</p>
+
+        <h2>4. Purpose of Use</h2>
+        <p>The information in Sections 2 and 3 is used only to show, analyze, advise on and forecast the condition and use of your phone, to display the widget, and to create pictures and files when you choose to. It is not used for advertising, tracking or identifying you.</p>
+
+        <h2>5. Retention and Deletion</h2>
+        <ul>
+            <li>The App keeps the latest 30,000 records of phone condition, the latest 20,000 changes to settings and apps, and about three years of per-app storage sizes. Older items are deleted automatically. Daily usage information is kept until you delete it.</li>
+            <li>"Delete all" in the settings or on the Analysis tab deletes the following items in Section 2: phone condition, steps, changes to settings and apps, usage information, charger names and "Try it" entries. Hardware check results can be deleted on the Hardware check screen. Experiment results in Forecast and display settings are deleted when you uninstall the App.</li>
+            <li>Uninstalling the App deletes all of its information on the device. Files and pictures that you exported, saved or shared yourself will remain.</li>
+            <li>All of the App's information is excluded from Android cloud backup and from device-to-device transfer.</li>
+        </ul>
+
+        <h2>6. When You Take Information Out Yourself</h2>
+        <p>The following features work <strong>only when you use them yourself</strong>. How the information is handled afterwards is subject to the terms of the app or service you choose.</p>
+        <ul>
+            <li><strong>Moving your records</strong>: writes the records in Section 2 (including steps, per-app usage time and charger names), the model name and the mark in Section 3 to a single file. You choose where to save it. <strong>This file is not encrypted.</strong> Anyone who opens it can read its contents, so please handle it with care. When you load a file, a copy of the replaced records is kept in the App's private storage so that you can undo it for 30 days. The copy is deleted when you open the "Move records" screen after that period, when you undo, or when you use "Delete all".</li>
+            <li><strong>Sharing and saving pictures</strong>: turns the monthly summary and the phone health report into a picture and passes it to the app you choose, or saves it where you choose. App names in the monthly summary are hidden by default. The health report includes the model name. Pictures made for this purpose remain temporarily in the App's private storage, and those more than a day old are deleted the next time a picture is made (they are also deleted by "Delete all").</li>
+            <li><strong>Copying values</strong>: copies values from Details to the device clipboard.</li>
+        </ul>
+        <p>Anyone who can see your screen can see the home screen widget. App names appear on it only if you turn that on in the settings.</p>
+
+        <h2>7. Permissions</h2>
+        <ul>
+            <li><strong>Usage access (PACKAGE_USAGE_STATS)</strong> [optional]: to show and analyze the usage information in Section 2, the storage and data used by each app, and when apps were last used.</li>
+            <li><strong>Physical activity (ACTIVITY_RECOGNITION)</strong> [optional]: to show and record the steps counted by the device. It is not used to judge your health.</li>
+            <li><strong>Phone (READ_PHONE_STATE / READ_BASIC_PHONE_STATE)</strong> [optional on Android 12 and earlier]: to show the type of mobile network, such as 4G or 5G. The App does not read your phone number, call state or call history.</li>
+            <li><strong>Microphone (RECORD_AUDIO)</strong> [optional]: to record for about 3 seconds when you run the microphone check and play it back on the spot. The recording is not saved to a file or sent anywhere.</li>
+            <li><strong>Biometrics (USE_BIOMETRIC)</strong>: to check that the fingerprint sensor responds in the hardware check. Android manages the fingerprint data, and the App receives only the result.</li>
+            <li><strong>Vibration (VIBRATE)</strong>: to check vibration in the hardware check.</li>
+            <li><strong>Network state (ACCESS_NETWORK_STATE)</strong>: to show and record the type and state of the connection. This permission does not allow the App to communicate over the network.</li>
+            <li><strong>Start at boot and wake lock (RECEIVE_BOOT_COMPLETED / WAKE_LOCK)</strong>: to continue regular recording after the device restarts.</li>
+            <li><strong>In-app billing (com.android.vending.BILLING)</strong>: to purchase and restore the Pro Plan through Google Play.</li>
+        </ul>
+        <p>You can use the App without granting the permissions marked [optional]. You can also withdraw them at any time in the device settings.</p>
+
+        <h2>8. External Transmission and Third-Party Services</h2>
+        <p>The App does not send any information about you to us or to any third party. We do not provide or sell user information to third parties.</p>
+        <p><strong>Google Play (distribution and payment)</strong><br>
+        The Pro Plan is purchased and restored through the Google Play Store on your device. Google manages the payment information, and we never receive details such as credit card numbers. In Google's console we can see the order information that Google provides to developers, such as the order number, purchase date and time, product, amount, and country or region.</p>
+        <p>If you have agreed in your device settings to share usage and diagnostics with Google, Google may provide us with information about crashes and similar problems in the App as developer statistics. This is a function of Android and Google Play and is not sent by the App. For how Google handles information, please see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+        <h2>9. Children</h2>
+        <p>The App is not designed for children. We do not collect personal information through the App from users of any age.</p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>We may change this policy. The updated policy will be posted on this page. If the information handled or the purposes change significantly, we will also let you know in the App.</p>
+
+        <h2>11. Contact</h2>
+        <div class="contact-box">
+            <strong>BunDev</strong><br>
+            Address: Hamamatsucho Dia Building 2F, 2-2-15 Hamamatsucho, Minato-ku, Tokyo 105-0013, Japan<br>
+            Email: support.bun.apps@gmail.com
+        </div>
+
+        <div class="footer">
+            Established: December 23, 2026<br>
+            © 2026 BunDev
+        </div>
+    </div>
+</div>
+
+<script>
+function setLang(lang) {
+    document.getElementById('content-ja').classList.toggle('hidden', lang !== 'ja');
+    document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+}
+if (!(navigator.language || 'ja').startsWith('ja')) setLang('en');
+</script>
+</body>
+</html>

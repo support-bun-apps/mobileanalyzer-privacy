@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Mobile Analyzer</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .lang-switcher {
+            text-align: right;
+            margin-bottom: 24px;
+        }
+        .lang-switcher button {
+            background: none;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 6px 14px;
+            font-size: 13px;
+            cursor: pointer;
+            margin-left: 6px;
+            color: #555;
+        }
+        .lang-switcher button.active {
+            background: #333;
+            color: #fff;
+            border-color: #333;
+        }
+        h1 {
+            font-size: 24px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 { font-size: 18px; margin-top: 30px; color: #000; }
+        p, li { font-size: 15px; color: #555; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        a { color: #333; }
+        .footer {
+            margin-top: 50px;
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+        .contact-box {
+            background-color: #fafafa;
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid #eee;
+            margin-top: 20px;
+            font-size: 15px;
+            color: #555;
+            line-height: 1.8;
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switcher">
+        <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- 日本語 -->
+    <div id="content-ja">
+        <h1>スマホ分析（Mobile Analyzer） 利用規約</h1>
+        <p>本利用規約（以下「本規約」）は、個人開発者BunDev（以下「当方」）が提供するスマートフォン向けアプリケーション「スマホ分析（Mobile Analyzer）」（以下「本アプリ」）の利用条件を定めるものです。</p>
+
+        <h2>第1条（規約への同意）</h2>
+        <p>ユーザーは、本規約に同意したうえで本アプリを利用するものとします。同意いただけない場合、本アプリを利用することはできません。</p>
+
+        <h2>第2条（サービスの内容）</h2>
+        <p>本アプリは、スマートフォンの状態と使い方を表示し、記録し、分析するアプリです。主な機能は次のとおりです。</p>
+        <ul>
+            <li>電池・CPU・メモリ・ストレージ・通信・センサー等の情報の表示と、用語の説明</li>
+            <li>端末内への定期的な記録と、記録に基づく分析および助言</li>
+            <li>画面・音・ボタン・センサー等の故障チェック</li>
+            <li>電池の残り時間などの予測と実験</li>
+            <li>ホーム画面ウィジェット</li>
+            <li>記録のファイルへの書き出しと読み込み（記録の引っ越し）</li>
+        </ul>
+        <p>表示できる情報や分析は、機種、Androidのバージョン、許可された権限、たまった記録の量によって異なります。</p>
+
+        <h2>第3条（Proプラン）</h2>
+        <p>一部の機能（以下「Proプラン」）は有料であり、一度の購入で継続して利用できる買い切り型のライセンスとして提供されます。月額料金はかかりません。Proプランの内容は次のとおりです。</p>
+        <ul>
+            <li><strong>スマホの健康診断書</strong>：電池の状態、故障チェックの結果、空き容量等を1枚の画像にまとめ、保存および共有できます。</li>
+            <li><strong>使い方の分析</strong>：画面の時間、ロック解除、通知、容量、権限等を掛け合わせた分析の答えを表示します。「使用状況へのアクセス」の許可が必要です。</li>
+            <li><strong>長い期間の分析</strong>：月のまとめ、設定やアプリを変えた前後の比較、電池・容量・使い方の変化等の分析の答えを表示します。答えの表示には、分析ごとに約7日から約3か月分の記録が必要です。一部の分析には「使用状況へのアクセス」の許可が必要です。</li>
+            <li><strong>充電器の比較の本数制限の解除</strong>：無料の状態では、名前を付けて比較できる充電器は2本までです。Proプランでは3本目以降も追加できます。</li>
+            <li><strong>着せ替え</strong>：キャラクター・アプリ・ウィジェットの色を8色から選択できます。無料の状態では1色のみです。</li>
+            <li><strong>今後追加されるPro機能</strong>：将来追加されるPro機能を、追加の支払いなくご利用いただけます。</li>
+        </ul>
+        <p>機種やAndroidのバージョンによっては、必要な情報を読み取れず、答えを表示できない分析があります。本アプリ内で、購入の前に見本を確認できます。</p>
+        <p>購入手続きおよび返金はGoogle Playを通じて行われ、Google社の定めるポリシーに従います。機種変更時等は「購入を復元」により、同一のGoogleアカウントで再度有効化できます。</p>
+
+        <h2>第4条（表示および分析の性質）</h2>
+        <ul>
+            <li>本アプリが表示する値は、端末およびAndroidが提供する情報に基づきます。実際の値と異なる場合や、読み取れない場合があります。</li>
+            <li>電池の最大容量、残り時間、電池の替え時その他の予測および分析は推定であり、結果を保証するものではありません。分析が示す関係は、原因を断定するものではありません。</li>
+            <li>故障チェックおよびスマホの健康診断書は、端末から読み取った値と、ユーザー自身による確認の結果をまとめたものです。製造者、修理業者その他の専門家による検査、鑑定または保証に代わるものではありません。端末の売買や譲渡の際は、当事者の責任でご利用ください。</li>
+            <li>本アプリは医療機器ではありません。歩数、画面の時間、夜にスマートフォンを見ない時間等の表示は、健康状態や睡眠の診断、治療または予防を目的とするものではありません。</li>
+        </ul>
+
+        <h2>第5条（記録の管理）</h2>
+        <ul>
+            <li>記録はユーザーの端末内にのみ保存されます。当方は記録の控えを持たず、削除または消失した記録を復元することはできません。</li>
+            <li>本アプリの記録は、Androidのクラウドバックアップおよび機種変更時の転送の対象外です。機種変更の際は、アンインストールまたは初期化の前に、「記録の引っ越し」でファイルに書き出してください。</li>
+            <li>書き出したファイルは暗号化されていません。ファイルおよび画像の保管と受け渡しは、ユーザーご自身の責任で行ってください。</li>
+            <li>端末の省電力機能等により、記録の間隔が空く場合や、記録が行われない場合があります。</li>
+        </ul>
+
+        <h2>第6条（禁止事項）</h2>
+        <ul>
+            <li>本アプリの逆コンパイル、リバースエンジニアリング、またはこれに類する行為（法令で認められる場合を除きます）。</li>
+            <li>不正な方法でProプランを利用する行為。</li>
+            <li>スマホの健康診断書その他の画像を改ざんし、または専門家による検査の結果であると偽って、第三者を誤認させる行為。</li>
+            <li>他人の端末に、その人の承諾なく本アプリを導入し、使い方の情報を取得する行為。</li>
+            <li>当方または第三者の知的財産権その他の権利を侵害する行為。</li>
+            <li>法令に違反する目的で本アプリを使用する行為。</li>
+        </ul>
+
+        <h2>第7条（免責事項）</h2>
+        <p>本アプリは「現状有姿」で提供され、将来のOSアップデート等に伴う完全な動作の継続を保証するものではありません。当方は、当方の責めに帰すことのできない事由（端末の故障や初期化、OSの仕様変更、Google Playの停止等）により生じた損害について、責任を負いません。</p>
+        <p>当方の過失（重大な過失を除きます）によりユーザーに損害が生じた場合、当方は、現実に生じた通常かつ直接の損害について、ユーザーが本アプリに支払った金額または500円のいずれか高い額を上限として責任を負います。当方に故意または重大な過失がある場合、この上限は適用されません。</p>
+
+        <h2>第8条（サービスの変更および終了）</h2>
+        <p>当方は、本アプリの内容を変更し、または提供を終了することがあります。ユーザーに重要な影響がある変更または終了を行う場合は、本アプリ内または本ページで事前にお知らせします。ただし、緊急の場合を除きます。</p>
+
+        <h2>第9条（規約の変更）</h2>
+        <p>当方は、ユーザーの一般の利益に適合する場合、または変更の必要性や内容等に照らして合理的である場合に、本規約を変更することがあります。変更する場合は、変更後の内容と効力を生じる日を、あらかじめ本アプリ内または本ページに掲載します。</p>
+
+        <h2>第10条（準拠法・管轄）</h2>
+        <p>本規約は日本法に準拠し、東京地方裁判所を第一審の専属的合意管轄裁判所とします。ただし、ユーザーがお住まいの国や地域の法令により認められる消費者の権利を制限するものではありません。</p>
+
+        <h2>第11条（お問い合わせ）</h2>
+        <p>BunDev（support.bun.apps@gmail.com）</p>
+
+        <div class="footer">
+            制定日：2026年12月23日<br>
+            © 2026 BunDev
+        </div>
+    </div>
+
+    <!-- English -->
+    <div id="content-en" class="hidden">
+        <h1>Mobile Analyzer Terms of Service</h1>
+        <p>These Terms of Service ("Terms") govern your use of the smartphone application "Mobile Analyzer" ("the App") provided by BunDev ("we" or "us"), an independent developer.</p>
+
+        <h2>Article 1 (Agreement to Terms)</h2>
+        <p>You use the App subject to your agreement to these Terms. If you do not agree, you may not use the App.</p>
+
+        <h2>Article 2 (Service Content)</h2>
+        <p>The App shows, records and analyzes the condition and use of your smartphone. Its main features are:</p>
+        <ul>
+            <li>Showing information about the battery, CPU, memory, storage, network, sensors and more, with explanations of terms</li>
+            <li>Regular recording on the device, and analysis and advice based on the records</li>
+            <li>Hardware checks for the screen, sound, buttons, sensors and more</li>
+            <li>Forecasts such as remaining battery time, and experiments</li>
+            <li>Home screen widget</li>
+            <li>Writing records to a file and loading them (moving your records)</li>
+        </ul>
+        <p>The information and analyses available vary by model, Android version, the permissions you grant and the amount of records.</p>
+
+        <h2>Article 3 (Pro Plan)</h2>
+        <p>Certain features ("Pro Plan") are available for a one-time purchase as an ongoing license. There is no subscription fee. The Pro Plan includes:</p>
+        <ul>
+            <li><strong>Phone health report</strong>: Puts battery condition, hardware check results, free storage and more into one picture that you can save and share.</li>
+            <li><strong>How you use your phone</strong>: Shows the answers of analyses that combine screen time, unlocks, notifications, storage, permissions and more. Usage access is required.</li>
+            <li><strong>Long-term analysis</strong>: Shows the answers of analyses such as the monthly summary, before-and-after comparisons when settings or apps change, and changes in battery, storage and usage. Depending on the analysis, about 7 days to about 3 months of records are needed before an answer appears. Some analyses require usage access.</li>
+            <li><strong>No limit on chargers to compare</strong>: Without the Pro Plan you can name and compare up to 2 chargers. With the Pro Plan you can add a third and more.</li>
+            <li><strong>Colors</strong>: Choose from 8 colors for the character, the app and the widget. Without the Pro Plan only 1 color is available.</li>
+            <li><strong>Future Pro features</strong>: Any Pro feature added in the future is included at no additional cost.</li>
+        </ul>
+        <p>On some models or Android versions, the necessary information cannot be read and some analyses cannot show an answer. You can view samples in the App before purchasing.</p>
+        <p>Purchases and refunds are handled through Google Play and are subject to Google's policies. On a new device, use "Restore purchases" with the same Google account to re-activate the Pro Plan.</p>
+
+        <h2>Article 4 (Nature of Values and Analyses)</h2>
+        <ul>
+            <li>The values shown are based on information provided by the device and Android. They may differ from actual values or may not be available.</li>
+            <li>Maximum battery capacity, remaining time, when to replace the battery and other forecasts and analyses are estimates, and results are not guaranteed. Relationships shown by an analysis do not establish a cause.</li>
+            <li>The hardware checks and the phone health report bring together values read from the device and the results of your own checks. They do not replace an inspection, appraisal or warranty by the manufacturer, a repair shop or any other professional. When a device is sold or given away, the parties use them at their own responsibility.</li>
+            <li>The App is not a medical device. Steps, screen time, the time you leave the phone alone at night and similar information are not intended to diagnose, treat or prevent any health or sleep condition.</li>
+        </ul>
+
+        <h2>Article 5 (Managing Records)</h2>
+        <ul>
+            <li>Records are stored only on your device. We hold no copy and cannot restore records that have been deleted or lost.</li>
+            <li>The App's records are excluded from Android cloud backup and device-to-device transfer. When you change phones, write your records to a file with "Move records" before uninstalling the App or resetting the device.</li>
+            <li>The file is not encrypted. You are responsible for storing and handing over files and pictures.</li>
+            <li>Due to battery-saving features of the device and similar causes, there may be gaps between records or recording may not take place.</li>
+        </ul>
+
+        <h2>Article 6 (Prohibited Actions)</h2>
+        <ul>
+            <li>Decompiling, reverse engineering, or similar acts against the App, except where permitted by law.</li>
+            <li>Using the Pro Plan by unauthorized means.</li>
+            <li>Misleading others by altering the phone health report or other pictures, or by presenting them as the result of a professional inspection.</li>
+            <li>Installing the App on another person's device without their consent to obtain information about how they use it.</li>
+            <li>Infringing on the intellectual property or other rights of us or any third party.</li>
+            <li>Using the App for any purpose that violates applicable laws.</li>
+        </ul>
+
+        <h2>Article 7 (Disclaimer)</h2>
+        <p>The App is provided "as is" and we do not guarantee continued full functionality following future OS updates. We are not liable for damages caused by events not attributable to us, such as device failure or reset, changes to the OS, or suspension of Google Play.</p>
+        <p>If you suffer damage due to our negligence (other than gross negligence), we are liable for ordinary and direct damage actually incurred, up to the amount you paid for the App or 500 Japanese yen, whichever is higher. This limit does not apply in cases of our willful misconduct or gross negligence.</p>
+
+        <h2>Article 8 (Changes and Termination of the Service)</h2>
+        <p>We may change the App or end its provision. If a change or termination has a significant effect on users, we will give notice in advance within the App or on this page, except in an emergency.</p>
+
+        <h2>Article 9 (Changes to Terms)</h2>
+        <p>We may change these Terms when the change benefits users in general, or when it is reasonable in light of its necessity and content. We will post the updated Terms and their effective date in advance within the App or on this page.</p>
+
+        <h2>Article 10 (Governing Law)</h2>
+        <p>These Terms are governed by the laws of Japan. The Tokyo District Court shall have exclusive jurisdiction as the court of first instance. This does not limit any consumer rights granted by the laws of the country or region where you live.</p>
+
+        <h2>Article 11 (Contact)</h2>
+        <p>BunDev (support.bun.apps@gmail.com)</p>
+
+        <div class="footer">
+            Established: December 23, 2026<br>
+            © 2026 BunDev
+        </div>
+    </div>
+</div>
+
+<script>
+function setLang(lang) {
+    document.getElementById('content-ja').classList.toggle('hidden', lang !== 'ja');
+    document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+}
+if (!(navigator.language || 'ja').startsWith('ja')) setLang('en');
+</script>
+</body>
+</html>
